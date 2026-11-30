@@ -121,8 +121,9 @@
 			font-weight: 600;
 		}
 
-		/* Elton's Cafe section */
-		.eltons-cafe {
+		/* Full-width song sections */
+		.eltons-cafe,
+		.misc-album {
 			background: #ffffff;
 			border-radius: 12px;
 			padding: 20px 24px 16px;
