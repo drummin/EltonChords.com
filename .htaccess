@@ -1,3 +1,10 @@
-AddHandler php5-script .php
-
+Options -Indexes
 RewriteEngine On
+
+# Keep source, catalog metadata, and housekeeping files off the public web.
+RewriteRule ^(?:_classes|_includes|_pages|_data)(?:/|$) - [F,L,NC]
+RewriteRule (?:^|/)(?:\.DS_Store|WS_FTP\.LOG|_notes)(?:/|$) - [F,L,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L,QSA]
