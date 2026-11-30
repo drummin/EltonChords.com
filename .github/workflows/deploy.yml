@@ -1,0 +1,55 @@
+name: Deploy Elton Chords website
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview file changes without uploading
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eltonchords-production
+  cancel-in-progress: false
+
+env:
+  TZ: America/New_York
+  DEPLOY_HOST: '173.255.193.212'
+  DEPLOY_USER: root
+  DEPLOY_PORT: '22'
+  DEPLOY_PATH: /var/www/eltonchords.com
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/master' && (github.event_name == 'workflow_dispatch' || vars.DEPLOY_ENABLED == 'true')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out website
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check PHP syntax
+        shell: bash
+        run: |
+          set -euo pipefail
+          php -r 'exit(PHP_VERSION_ID >= 80100 ? 0 : 1);'
+          git ls-files -z -- '*.php' > "$RUNNER_TEMP/eltonchords-php-files"
+          while IFS= read -r -d '' file; do
+            php -l "$file"
+          done < "$RUNNER_TEMP/eltonchords-php-files"
+
+      - name: Preview or upload website
+        shell: bash
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
+        run: |
+          export DEPLOY_KNOWN_HOSTS="$(cat deploy/known_hosts)"
+          bash deploy/github-actions-deploy.sh
