@@ -1,0 +1,57 @@
+* {
+  font-family: helvetica, arial, sans-serif; }
+
+a.button, div.button {
+  font-size: 14px;
+  display: inline-block;
+  margin: 8px 5px;
+  padding: 9px 10px;
+  border-radius: 5px;
+  background-color: lightgrey;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  line-height: 140%; }
+
+.movie-options {
+  width: 600px;
+  margin: 20px auto;
+  line-height: 160%;
+  font-size: 13px;
+  text-transform: uppercase; }
+  .movie-options select {
+    background-color: white;
+    height: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    width: 100%;
+    border: none;
+    border: 1px solid #cccccc;
+    margin: 0px 0px 10px 0px;
+    max-width: 400px; }
+
+table.movie-list {
+  width: 600px;
+  margin: 20px auto; }
+  table.movie-list tr:nth-of-type(even) {
+    background-color: #e6e6e6; }
+  table.movie-list tr td:first-child {
+    padding: 10px;
+    line-height: 150%; }
+  table.movie-list tr td.notwatched {
+    background-color: #27ae60;
+    width: 75px;
+    text-align: center;
+    color: white;
+    font-size: 12px;
+    text-transform: uppercase; }
+  table.movie-list tr td.watched {
+    color: gray;
+    width: 75px;
+    text-align: center;
+    font-size: 12px;
+    text-transform: uppercase; }
+  table.movie-list tr td {
+    padding: 5px; }
+
+/*# sourceMappingURL=styles.css.map */
