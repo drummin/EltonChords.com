@@ -1264,6 +1264,18 @@
       {
         "file": "whos-gonna-love-you.txt",
         "title": "Who's Gonna Love You"
+      },
+      {
+        "file": "nina.txt",
+        "title": "Nina"
+      },
+      {
+        "file": "smokestack-children.txt",
+        "title": "Smokestack Children"
+      },
+      {
+        "file": "the-witchs-house.txt",
+        "title": "The Witch's House"
       }
     ]
   },
@@ -2012,6 +2024,34 @@
       {
         "file": "wild-love.txt",
         "title": "Wild Love"
+      },
+      {
+        "file": "dancing-in-the-end-zone.txt",
+        "title": "Dancing in the End Zone"
+      },
+      {
+        "file": "never-too-late-lion-king.txt",
+        "title": "Never Too Late (The Lion King)"
+      },
+      {
+        "file": "sweetheart-on-parade.txt",
+        "title": "Sweetheart on Parade"
+      },
+      {
+        "file": "cant-get-over-getting-over-losing-you.txt",
+        "title": "Can't Get Over Getting Over Losing You"
+      },
+      {
+        "file": "for-wanting-you.txt",
+        "title": "For Wanting You"
+      },
+      {
+        "file": "hell.txt",
+        "title": "Hell"
+      },
+      {
+        "file": "the-heart-of-every-girl.txt",
+        "title": "The Heart of Every Girl"
       }
     ]
   },
@@ -2392,6 +2432,10 @@
       {
         "file": "stolen-car.txt",
         "title": "Stolen Car"
+      },
+      {
+        "file": "nothing-else-matters.txt",
+        "title": "Nothing Else Matters"
       }
     ]
   },
@@ -2562,6 +2606,10 @@
       {
         "file": "when-love-is-dying.txt",
         "title": "When Love Is Dying"
+      },
+      {
+        "file": "hearts-have-turned-to-stone.txt",
+        "title": "Hearts Have Turned to Stone"
       }
     ]
   },
@@ -2676,6 +2724,10 @@
       {
         "file": "never-too-late.txt",
         "title": "Never Too Late"
+      },
+      {
+        "file": "the-river-man.txt",
+        "title": "The River Man"
       }
     ]
   },
@@ -2730,6 +2782,10 @@
       {
         "file": "wonderful-crazy-nights.txt",
         "title": "Wonderful Crazy Night"
+      },
+      {
+        "file": "no-monsters.txt",
+        "title": "No Monsters"
       }
     ]
   },
@@ -2748,6 +2804,10 @@
       {
         "file": "three-way-love-affair.txt",
         "title": "Three Way Love Affair"
+      },
+      {
+        "file": "nice-and-slow.txt",
+        "title": "Nice and Slow"
       }
     ]
   },
@@ -2786,6 +2846,10 @@
       {
         "file": "bennie-and-the-jets.txt",
         "title": "Bennie And The Jets"
+      },
+      {
+        "file": "hello-hello.txt",
+        "title": "Hello Hello"
       }
     ],
     "note": "Song charts; soundtrack arrangements may differ."
@@ -2845,6 +2909,14 @@
       {
         "file": "solidarity.txt",
         "title": "Solidarity"
+      },
+      {
+        "file": "not-a-tea-dance-outtake.txt",
+        "title": "Not a Tea Dance (Outtake)"
+      },
+      {
+        "file": "not-only-poofs-outtake.txt",
+        "title": "Not Only Poofs (Outtake)"
       }
     ]
   },
@@ -2929,6 +3001,10 @@
       {
         "file": "girl-for-the-job.txt",
         "title": "Girl for the Job"
+      },
+      {
+        "file": "your-twenties.txt",
+        "title": "Your Twenties"
       }
     ]
   }
